@@ -1,0 +1,65 @@
+```gitignore
+# =========================
+# Python build artifacts
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Virtual environments
+# =========================
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# Packaging / distribution
+# =========================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# =========================
+# Test / cache
+# =========================
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Local test artifacts
+# =========================
+*.html
+*.jsonl
+*.log
+
+# =========================
+# Twine / credentials
+# =========================
+.pypirc
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+```
+
